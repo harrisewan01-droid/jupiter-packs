@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jupiter — Ready-to-Post Motivation Packs</title>
+  <meta name="description" content="Grow a faceless motivation page without editing. 4K, 60fps stickman animation packs for TikTok, Reels and Shorts." />
+  <link rel="icon" type="image/png" href="assets/jupiter-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="starfield" class="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top">
+        <img src="assets/jupiter-mark.png" alt="Jupiter" class="brand-mark" width="40" height="40" />
+        <span class="brand-name">Jupiter</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#how">How</a>
+        <a href="#packs">Packs</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-sm" href="#packs">Shop</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="hero-brand">
+          <img src="assets/jupiter-mark.png" alt="" class="hero-brand-mark" width="56" height="56" />
+          Jupiter
+        </p>
+        <h1>Grow a Faceless Motivation Page Without Editing</h1>
+        <p class="lede">
+          Ready-to-post 4K packs. Captions synced. Post daily.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#packs">Shop Packs</a>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal" style="--d: 120ms">
+        <div class="phone">
+          <div class="phone-bezel">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <video
+                class="hero-video"
+                src="assets/video/hero-preview.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="auto"
+                aria-label="Jupiter pack preview"
+              ></video>
+            </div>
+          </div>
+          <div class="phone-glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <div class="section-head reveal">
+        <p class="eyebrow">How it works</p>
+        <h2>Three steps. Zero editing.</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal" style="--d: 0ms">
+          <span class="step-num">01</span>
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="8" width="28" height="24" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 16h16M12 21h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Pick a pack</h3>
+          <p>Starter, Pro, Elite, or Studio. Themes: motivation, money, discipline, mindset, success.</p>
+        </li>
+        <li class="step reveal" style="--d: 100ms">
+          <span class="step-num">02</span>
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 8v18M20 26l-6-6M20 26l6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 30h24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Download</h3>
+          <p>Instant delivery. Vertical 9:16 files, 4K 60fps, captions already burned in.</p>
+        </li>
+        <li class="step reveal" style="--d: 200ms">
+          <span class="step-num">03</span>
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="12" y="6" width="16" height="28" rx="3" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="28" r="1.5" fill="currentColor"/><path d="M16 12h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Post daily</h3>
+          <p>Drop into TikTok, Reels or Shorts. Use the schedule guide. Grow without the grind.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section packs" id="packs">
+      <div class="section-head reveal">
+        <p class="eyebrow">Bundles</p>
+        <h2>Pick your pack.</h2>
+      </div>
+      <div class="pack-grid">
+        <article class="pack reveal" style="--d: 0ms">
+          <div class="pack-body">
+            <p class="pack-tag">Starter</p>
+            <h3>10 videos</h3>
+            <p class="pack-desc">Two weeks of daily posts.</p>
+            <ul class="pack-meta">
+              <li>4K · 60fps · 9:16</li>
+              <li>Synced captions</li>
+              <li>End cards</li>
+            </ul>
+            <div class="pack-foot">
+              <div class="price-block">
+                <p class="price-was">$19</p>
+                <p class="price">$9</p>
+                <p class="price-note">~$0.90 / video</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm"
+                data-sellauth-shop="238783"
+                data-sellauth-shop-url="https://jupiterclips.mysellauth.com"
+                data-sellauth-theme="dark"
+                data-sellauth-cart='[{"productId":817606,"variantId":1401376,"quantity":1}]'
+              >Get Starter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pack pack-featured reveal" style="--d: 80ms">
+          <div class="pack-ribbon">Best value</div>
+          <div class="pack-body">
+            <p class="pack-tag">Pro</p>
+            <h3>30 videos</h3>
+            <p class="pack-desc">A full month of content.</p>
+            <ul class="pack-meta">
+              <li>Captions + graphs</li>
+              <li>Counters & badges</li>
+              <li>Schedule guide</li>
+            </ul>
+            <div class="pack-foot">
+              <div class="price-block">
+                <p class="price-was">$39</p>
+                <p class="price">$19</p>
+                <p class="price-note">~$0.63 / video</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-primary btn-sm"
+                data-sellauth-shop="238783"
+                data-sellauth-shop-url="https://jupiterclips.mysellauth.com"
+                data-sellauth-theme="dark"
+                data-sellauth-cart='[{"productId":817652,"variantId":1401474,"quantity":1}]'
+              >Get Pro</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pack reveal" style="--d: 160ms">
+          <div class="pack-body">
+            <p class="pack-tag">Elite</p>
+            <h3>60 videos</h3>
+            <p class="pack-desc">Two months of runway.</p>
+            <ul class="pack-meta">
+              <li>All themes</li>
+              <li>Full motion kit</li>
+              <li>Priority delivery</li>
+            </ul>
+            <div class="pack-foot">
+              <div class="price-block">
+                <p class="price-was">$69</p>
+                <p class="price">$34</p>
+                <p class="price-note">~$0.57 / video</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm"
+                data-sellauth-shop="238783"
+                data-sellauth-shop-url="https://jupiterclips.mysellauth.com"
+                data-sellauth-theme="dark"
+                data-sellauth-cart='[{"productId":826390,"variantId":1419810,"quantity":1}]'
+              >Get Elite</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pack pack-studio reveal" style="--d: 240ms">
+          <div class="pack-ribbon">Crazy deal</div>
+          <div class="pack-body">
+            <p class="pack-tag">Studio</p>
+            <h3>500 videos</h3>
+            <p class="pack-desc">Premium editor. Custom videos. Built for serious pages.</p>
+            <ul class="pack-meta">
+              <li>500 ready-to-post videos</li>
+              <li>Premium editor access</li>
+              <li>Customize your videos</li>
+            </ul>
+            <div class="pack-foot">
+              <div class="price-block">
+                <p class="price-was">$300</p>
+                <p class="price">$150</p>
+                <p class="price-note">~$0.30 / video</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-primary btn-sm"
+                data-sellauth-shop="238783"
+                data-sellauth-shop-url="https://jupiterclips.mysellauth.com"
+                data-sellauth-theme="dark"
+                data-sellauth-cart='[{"productId":1017500,"variantId":2185050,"quantity":1}]'
+              >Get Studio</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section included" id="included">
+      <div class="section-head reveal">
+        <p class="eyebrow">What's included</p>
+        <h2>Everything you need to post.</h2>
+      </div>
+      <div class="include-grid">
+        <article class="include reveal" style="--d: 0ms">
+          <div class="include-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="8" width="28" height="32" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M18 18h12M18 24h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="24" cy="34" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>4K · 60fps</h3>
+          <p>Crisp vertical files. Built for phones. Looks sharp on every feed.</p>
+        </article>
+        <article class="include reveal" style="--d: 80ms">
+          <div class="include-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M12 30l8-8 6 6 10-12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="10" y="10" width="28" height="28" rx="3" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Synced captions</h3>
+          <p>Word-by-word timing. No CapCut. No guessing. Just upload.</p>
+        </article>
+        <article class="include reveal" style="--d: 160ms">
+          <div class="include-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="12" y="14" width="24" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M18 34h12M24 34v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Engagement end cards</h3>
+          <p>Follow prompts, saves, shares. Designed to push watch time and action.</p>
+        </article>
+        <article class="include reveal" style="--d: 240ms">
+          <div class="include-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="1.5"/><path d="M24 16v8l5 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Posting schedule guide</h3>
+          <p>When to post. How to rotate themes. Keep the page alive without burnout.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="why-panel reveal">
+        <div class="why-copy">
+          <p class="eyebrow">Why faceless content</p>
+          <h2>Build the page. Keep your face.</h2>
+          <p>
+            Faceless motivation pages grow on consistency, not camera presence. Post stickman packs daily, stack views, then monetize through the creator fund, brand deals, and your own digital products.
+          </p>
+          <ul class="why-list">
+            <li>
+              <span class="why-dot"></span>
+              <div>
+                <strong>Creator fund</strong>
+                <span>Turn watch time into payouts once you hit platform thresholds.</span>
+              </div>
+            </li>
+            <li>
+              <span class="why-dot"></span>
+              <div>
+                <strong>Brand deals</strong>
+                <span>Audience trust opens paid placements without ever being on camera.</span>
+              </div>
+            </li>
+            <li>
+              <span class="why-dot"></span>
+              <div>
+                <strong>Your products</strong>
+                <span>Sell ebooks, prompts, or your own packs to a warm following.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Straight answers.</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>Licensing?</summary>
+          <p>Commercial use on your own accounts. One license per creator. No reselling the packs.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>File format?</summary>
+          <p>MP4 · 4K · 60fps · 9:16. Captions burned in. Ready for TikTok, Reels, Shorts.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Delivery?</summary>
+          <p>Instant download after purchase.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Refunds?</summary>
+          <p>Final once downloaded. Corrupted files get replaced within 7 days.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section cta-band" id="contact">
+      <div class="cta-inner reveal">
+        <img src="assets/jupiter-mark.png" alt="" class="cta-mark" width="96" height="96" />
+        <h2>Start posting today.</h2>
+        <p>Pick a pack. Download. Hit publish. Your faceless page starts now.</p>
+        <a class="btn btn-primary" href="#packs">Shop Packs</a>
+        <a class="cta-mail" href="mailto:hello@jupiterpacks.com">hello@jupiterpacks.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand" href="#top">
+        <img src="assets/jupiter-mark.png" alt="Jupiter" class="brand-mark" width="36" height="36" />
+        <span class="brand-name">Jupiter</span>
+      </a>
+      <div class="footer-links">
+        <a href="#how">How it works</a>
+        <a href="#packs">Packs</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:hello@jupiterpacks.com">Contact</a>
+      </div>
+      <div class="socials" aria-label="Social links">
+        <a class="social-tiktok" href="https://www.tiktok.com/@jupiterclips1" target="_blank" rel="noopener noreferrer" aria-label="TikTok @jupiterclips1">
+          <img src="assets/tiktok-badge.png" alt="TikTok" width="44" height="44" />
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Jupiter. All rights reserved.</p>
+      <div class="legal">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Licensing</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://static.sellauth.com/embed/v3.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
